@@ -1,0 +1,117 @@
+# Node.js dependencies
+/node_modules/
+
+# Next.js build outputs
+/.next/
+/out/
+/dist/
+/build/
+
+# Local env files (do not commit secrets)
+/.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Test coverage
+/coverage/
+/.nyc_output/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# OS generated files
+ehthumbs.db
+Icon?
+
+# Misc
+.cache/
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Optional: vercel/local project files
+.vercel/
+.vercel/output/
+```// filepath: c:\Users\perez\OneDrive\Escritorio\animated-flower-page\.gitignore
+# Node.js dependencies
+/node_modules/
+
+# Next.js build outputs
+/.next/
+/out/
+/dist/
+/build/
+
+# Local env files (do not commit secrets)
+/.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Test coverage
+/coverage/
+/.nyc_output/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# OS generated files
+ehthumbs.db
+Icon?
+
+# Misc
+.cache/
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Optional: vercel/local project files
+.vercel/
+.vercel/output/
